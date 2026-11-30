@@ -123,7 +123,7 @@ const Login = (props) => {
   // <getUserProfileSnippet>
   const getUserProfile = async (user_email) => {
     try {
-      var userResponse = await UserService.getUserDetailByEmail('bnguyen42@dxc.com');
+      var userResponse = await UserService.getUserDetailByEmail(user_email);
 
       let user_data = null;
       if (userResponse && userResponse.data && userResponse.data.length > 0) {

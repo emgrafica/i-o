@@ -187,9 +187,9 @@ CommentComponent.defaultProps = {
     rating: "",
     uid: "68de1a3c8714fc90a3788597cebb352f",
     updatedBy: "io.devtest",
-    updatedByUserEmail: "tbui25@dxc.com",
+    updatedByUserEmail: "ana.byrne@oakline.example",
     updatedByUserFullName: "Thao Bui",
-    updatedByUserName: "tbui25@dxc.com",
+    updatedByUserName: "ana.byrne@oakline.example",
     updatedByUserTitle: "",
     useful: ""
   }],

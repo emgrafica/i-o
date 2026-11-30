@@ -70,7 +70,7 @@ ticketRequestMini.defaultProps = {
     updateDate: "2021-06-16 14:15:02",
     priority: "3 - Medium",
     requestFor: "Thanh Do",
-    email: "tdo25@dxc.com",
+    email: "ana.byrne@oakline.example",
     telephone: "+84-28-3923-8520",
     location: "",
     category: "Hardware",

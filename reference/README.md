@@ -1,6 +1,8 @@
 # Reference: the 2021 surfaces
 
-These are the imported 2021 front ends, kept **as design and behaviour reference only**. They aren't built, aren't in the npm workspace, and won't run: they depend on a private third-party component library (not included and not licensed for i-o) and on customer backends that no longer exist.
+These are the imported 2021 front ends, kept **as design and behaviour reference only**. They aren't in the npm workspace and are never deployed: their customer backends no longer exist, and `portal-2021` depends on a private third-party component library that is not included and not licensed for i-o.
+
+Two of them can run **locally as demos** with mock data and sign-in bypassed — see `hub-2021/DEMO.md` and `portal-2021/DEMO.md` (the portal needs your own local copy of that library; it is never committed). Shared demo plumbing lives in `_demo-kit/`.
 
 | Folder | What to take from it |
 |---|---|

@@ -225,7 +225,7 @@ DeviceCard.defaultProps = {
         "request_type": "pc_lost_stolen",
         "request_stage": "preparing_device",
         "created_at": "2021-10-25 04:52:23",
-        "requested_for": "tdo43@dxc.com"
+        "requested_for": "ana.byrne@oakline.example"
       }
     ],
     "process_stage": {

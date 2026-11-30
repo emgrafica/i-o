@@ -61,7 +61,7 @@ const HomePage = (props, usersInfo) => {
       page_size: 20,
       page_index: 1,
       user_name: currentUser.user_name,
-      // user_name:  "tdo43@dxc.com"
+      // user_name:  "ana.byrne@oakline.example"
     };
     props.fetchWhatsnewsItem(currentUser, 20);
     props.loadMyStuffAction(currentUser.user_name);

@@ -8,3 +8,7 @@ storybook-static/
 .DS_Store
 *.log
 .eslintcache
+
+# Local-only copies of third-party libraries (never commit)
+.local/
+**/node_modules/@lumos/

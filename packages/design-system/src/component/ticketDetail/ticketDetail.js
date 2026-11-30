@@ -155,7 +155,7 @@ ticketDetail.defaultProps = {
     updateDate: "2021-06-23 04:15:00",
     priority: "3 - Medium",
     requestFor: "Hai Huynh ",
-    email: "hhuynh30@dxc.com",
+    email: "ana.byrne@oakline.example",
     deliveryRef: 'https://vnexpress.net/',
     telephone: "",
     location: "",

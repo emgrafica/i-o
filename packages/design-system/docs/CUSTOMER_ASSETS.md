@@ -25,10 +25,10 @@ You'll review these yourself once Storybook is running (decision 2026-11-23). No
 | `src/assets/styles/scss/variable.scss` | 134 | `// Brand aliases (2026). The DXC purple palette was replaced with monochrome` |
 | `src/component/index.js` | 26 | `import IoDxcGear from './dxcGear/dxcGear';` |
 | `src/component/index.js` | 69 | ` IoDxcGear,` |
-| `src/component/ticketRequestMini/ticketRequestMini.js` | 73 | ` email: "tdo25@dxc.com",` |
+| `src/component/ticketRequestMini/ticketRequestMini.js` | 73 | ` email: "tdo2ana.byrne@oakline.example",` (was a staff e-mail — replaced) |
 | `src/component/deviceComponent/device.js` | 83 | ` company: "DXC Technology",` |
-| `src/component/overlay/overlay.js` | 63 | ` email: "bnguyen42@dxc.com",` |
-| `src/component/overlay/overlay.js` | 74 | ` user_name: "bnguyen42@dxc.com"` |
+| `src/component/overlay/overlay.js` | 63 | ` email: "bnguyen4ana.byrne@oakline.example",` (was a staff e-mail — replaced) |
+| `src/component/overlay/overlay.js` | 74 | ` user_name: "bnguyen4ana.byrne@oakline.example"` (was a staff e-mail — replaced) |
 | `src/component/attachmentComponent/attachmentComponent.js` | 83 | ` createdBy: "io.dev",` |
 | `src/component/footerComponent/footer.js` | 41 | ` copyright: "© DXC Technology Company",` |
 | `src/component/announcementsCard/announcementsCard.js` | 33 | ` content: "A new version of Pulse VPN (version 9.1.12) will be available on Aug. 17, 2021 for install followin` |
@@ -38,35 +38,35 @@ You'll review these yourself once Storybook is running (decision 2026-11-23). No
 | `src/component/cardComponent/secretKeyExpiringCard/secretKeyExpiringCard.scss` | 108 | ` .io-article-item {` |
 | `src/component/cardComponent/secretKeyExpiringCard/secretKeyExpiringCard.js` | 11 | ` <div className="io-article-ticket secretkey-expiring">` |
 | `src/component/cardComponent/secretKeyExpiringCard/secretKeyExpiringCard.js` | 12 | ` <Card className={"io-article-item card-wrap"}` |
-| `src/component/cardComponent/acknowledgeCard/acknowledgeCard.js` | 140 | ` requested_for: "tdo43@dxc.com"` |
+| `src/component/cardComponent/acknowledgeCard/acknowledgeCard.js` | 140 | ` requested_for: "tdo4ana.byrne@oakline.example"` (was a staff e-mail — replaced) |
 | `src/component/cardComponent/generalCard/generalCard.js` | 134 | `	srcIcon: "https://cdn.i-o.systems/images/devices_lenovo_thinkcentre_m92p.jpg",` |
-| `src/component/cardComponent/deviceCard/deviceCard.js` | 228 | ` "requested_for": "tdo43@dxc.com"` |
+| `src/component/cardComponent/deviceCard/deviceCard.js` | 228 | ` "requested_for": "tdo4ana.byrne@oakline.example"` (was a staff e-mail — replaced) |
 | `src/component/cardComponent/deviceCard/deviceCard.stories.js` | 30 | ` url: 'https://www.figma.com/file/EWof1O4DQ4gLEt0cmLwFdD?node-id=3445%3A206'` |
 | `src/component/cardComponent/deviceCard/deviceCard.stories.js` | 49 | ` url : 'https://www.figma.com/file/GuxGvKlR4K4h2e1jbzj0r0?node-id=1924%3A439'` |
 | `src/component/cardComponent/deviceCard/deviceCard.stories.js` | 67 | ` url: 'https://www.figma.com/file/GuxGvKlR4K4h2e1jbzj0r0?node-id=1924%3A439'` |
-| `src/component/cardComponent/singleIssuesCard/singleIssuesCard.js` | 90 | ` "email": "bnguyen42@dxc.com",` |
+| `src/component/cardComponent/singleIssuesCard/singleIssuesCard.js` | 90 | ` "email": "bnguyen4ana.byrne@oakline.example",` (was a staff e-mail — replaced) |
 | `src/component/cardComponent/singleIssuesCard/singleIssuesCard.js` | 102 | ` "shortDescription": "Submit your PC replacement request i-o.",` |
 | `src/component/cardComponent/singleIssuesCard/singleIssuesCard.js` | 105 | ` "openBy": "i-o Dev",` |
-| `src/component/cardComponent/singleIssuesCard/singleIssuesCard.js` | 107 | ` "email": "bnguyen42@dxc.com",` |
+| `src/component/cardComponent/singleIssuesCard/singleIssuesCard.js` | 107 | ` "email": "bnguyen4ana.byrne@oakline.example",` (was a staff e-mail — replaced) |
 | `src/component/cardComponent/singleIssuesCard/singleIssuesCard.js` | 110 | ` "item": "PC Refresh (Invitation Only) i-o",` |
 | `src/component/cardComponent/relatedArticle/relatedArticle.js` | 227 | ` "Universal ID is replacing Global Pass as the new way you will log into DXC sites, applications and tools. Un` |
 | `src/component/cardComponent/supportArticle/supportArticle.stories.js` | 23 | ` "Universal ID is replacing Global Pass as the new way you will log into DXC sites, applications and tools. Un` |
 | `src/component/cardComponent/supportArticle/supportArticle.stories.js` | 43 | ` "Universal ID is replacing Global Pass as the new way you will log into DXC sites, applications and tools. Un` |
 | `src/component/cardComponent/supportArticle/supportArticle.js` | 237 | ` "Universal ID is replacing Global Pass as the new way you will log into DXC sites, applications and tools. Un` |
-| `src/component/cardComponent/pcCard/pcCard.js` | 137 | ` requested_for: "tdo43@dxc.com"` |
+| `src/component/cardComponent/pcCard/pcCard.js` | 137 | ` requested_for: "tdo4ana.byrne@oakline.example"` (was a staff e-mail — replaced) |
 | `src/component/pilotMode/pilotMode.js` | 4 | `import logoDefault from "./../../assets/images/dxcbrand.png";` |
-| `src/component/mydevicesDetail/mydevicesDetail.js` | 198 | ` requested_for: "tdo43@dxc.com"` |
+| `src/component/mydevicesDetail/mydevicesDetail.js` | 198 | ` requested_for: "tdo4ana.byrne@oakline.example"` (was a staff e-mail — replaced) |
 | `src/component/input/selectBox/select.stories.js` | 16 | `// url: 'https://www.figma.com/file/GuxGvKlR4K4h2e1jbzj0r0?node-id=2580%3A69'` |
 | `src/component/input/radioGroup/radioGroupComponent.stories.js` | 16 | `// url: 'https://www.figma.com/file/GuxGvKlR4K4h2e1jbzj0r0?node-id=2580%3A69'` |
 | `src/component/input/selectRadio/selectTreeComponent.stories.js` | 16 | `// url: 'https://www.figma.com/file/GuxGvKlR4K4h2e1jbzj0r0?node-id=2580%3A69'` |
 | `src/component/suportCard/supportCard.js` | 101 | ` company: "DXC Technology",` |
 | `src/component/deliveryCardComponent/deliveryCard.js` | 38 | ` // companyName: 'DXC',` |
-| `src/component/ticketRequest/ticketRequest.js` | 145 | ` email: "tdo25@dxc.com",` |
+| `src/component/ticketRequest/ticketRequest.js` | 145 | ` email: "tdo2ana.byrne@oakline.example",` (was a staff e-mail — replaced) |
 | `src/component/accordion/accordionDetails/accordionDetails.stories.js` | 21 | ` "Universal ID is replacing Global Pass as the new way you will log into DXC sites, applications and tools. Un` |
 | `src/component/accordion/accordionDetails/accordionDetails.js` | 123 | ` "Universal ID is replacing Global Pass as the new way you will log into DXC sites, applications and tools. Un` |
 | `src/component/topNav/topNav.js` | 3 | `import logoDefault from './../../assets/images/logo_dxc_logo_horizontal.png';` |
 | `src/component/ticketDetail/ticketDetail.js` | 153 | ` description: "PDXC Alert Monitor Server: AMCAMDPFPFDB01: MSSQL-6 Issue in connecting database",` |
-| `src/component/ticketDetail/ticketDetail.js` | 158 | ` email: "hhuynh30@dxc.com",` |
+| `src/component/ticketDetail/ticketDetail.js` | 158 | ` email: "hhuynh3ana.byrne@oakline.example",` (was a staff e-mail — replaced) |
 | `src/component/dxcGear/dxcGear.js` | 8 | `import "./dxcGear.scss";` |
 | `src/component/dxcGear/dxcGear.js` | 14 | ` productionPrefix: "dxc-gear"` |
 | `src/component/dxcGear/dxcGear.js` | 16 | `const DxcGear = (props) => {` |

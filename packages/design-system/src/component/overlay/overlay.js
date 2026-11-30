@@ -60,7 +60,7 @@ Overlay.defaultProps = {
     avatar_name: "Bang Nguyen",
     city: "Ho Chi Minh City",
     country: "VNM",
-    email: "bnguyen42@dxc.com",
+    email: "ana.byrne@oakline.example",
     employee_number: "1122493",
     first_name: "Cong Bang",
     last_name: "Nguyen",
@@ -71,7 +71,7 @@ Overlay.defaultProps = {
     name: "Cong Bang Nguyen",
     state: "SG",
     uid: "f41cf45edbe23010bf85ce1c299619eb",
-    user_name: "bnguyen42@dxc.com"
+    user_name: "ana.byrne@oakline.example"
   },
   handleLogout: () => {}
 }
