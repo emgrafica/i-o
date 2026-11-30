@@ -1,7 +1,7 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { createBrowserRouter, RouterProvider } from 'react-router-dom';
-import '@i-o/design-system/design/tokens.css';
+import '@i-o/ui/tokens.css';
 import '@i-o/ui/styles.css';
 import './portal.css';
 import './i18n';

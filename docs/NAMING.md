@@ -15,3 +15,8 @@ The imported projects used three working titles. They're retired, and every refe
 **Kept on purpose:** `myTechnologyAssets` and related GraphQL types. This is an API field meaning "my technology assets", not a product name.
 
 **About 1,700 replacements** in total across code, text, translations and file names. `scripts/check-names.sh` (run with `npm run check:names`) fails if any title comes back.
+
+
+## 2026-11-30: design system → Unit
+
+The design system and its packages moved to **Unit** (`emgrafica/unit`): `@i-o/design-system` and `@i-o/design-system-classic` became `@unit/ui` and `@unit/tokens`; `Io*` components became `Unit*`, and `--io-*` tokens became `--unit-*`. See Unit's `docs/NAMING.md`.

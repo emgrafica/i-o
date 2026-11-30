@@ -1,5 +1,7 @@
 # Inventory
 
+> **2026-11-30:** the design system (`packages/design-system`, `packages/design-system-classic`) and `reference/` moved to **Unit** (`emgrafica/unit`). Paths below to those folders now refer to that repository.
+
 | Part | Came from (2021 source; the folder mapping is in the local archive's `INVENTORY.md`) | Original stack | Code files | Last commit | Notes on import |
 |---|---|---|---|---|---|
 | `packages/design-system` | the 2021 component-library Storybook, rebuilt on 2026-11-23 | Storybook 6, CRA, node-sass → **Vite 6, Storybook 8.6, Dart Sass** | 63 stories | 2021-11-11 (source) | Brand purple → black; tokens `--up-*` → `--io-*`; package `@i-o/design-system` |

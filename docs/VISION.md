@@ -43,7 +43,7 @@ Ambition: to be the most capable and flexible systems-integration organisation i
 4. **Sense, then act.** The organism watches events and signals as well as answering requests: it notices, explains, suggests and fixes.
 5. **Trust by design.** Every action has an owner, a permission, a reason and an audit trail. Consequential actions need human approval. Customers set the rules for what the organism may do on its own.
 6. **Evolves with use.** Every resolved request, decision and correction teaches the organism, within each customer's own boundary.
-7. **One design language.** `@i-o/design-system` gives every surface the same calm, monochrome, task-first language, themeable per customer through tokens.
+7. **One design language.** **Unit** (`emgrafica/unit`), the i-o design system, gives every surface the same calm, monochrome, task-first language, themeable per customer through tokens.
 
 ## Architecture in one picture
 

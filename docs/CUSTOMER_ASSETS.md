@@ -1,5 +1,7 @@
 # Customer assets to review
 
+> **2026-11-30:** the design system (`packages/design-system`, `packages/design-system-classic`) and `reference/` moved to **Unit** (`emgrafica/unit`). Paths below to those folders now refer to that repository.
+
 These came from customer projects. Working-title names are already gone (see `NAMING.md`); the items below are the **customer's own** names, logos, photography and endpoints, which you're reviewing yourself. Nothing here has been removed yet.
 
 ## Mentions by part

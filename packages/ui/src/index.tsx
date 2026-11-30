@@ -6,7 +6,7 @@ import {
 
 /**
  * @i-o/ui: React 18 building blocks for every i-o surface.
- * Styles: import '@i-o/ui/styles.css' once (it relies on the --io-* tokens).
+ * Styles: import '@i-o/ui/styles.css' once (it relies on the --unit-* tokens).
  */
 
 const cx = (...names: Array<string | false | undefined | null>) => names.filter(Boolean).join(' ');

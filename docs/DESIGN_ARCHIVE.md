@@ -1,5 +1,7 @@
 # Design archive
 
+> **2026-11-30:** the design system (`packages/design-system`, `packages/design-system-classic`) and `reference/` moved to **Unit** (`emgrafica/unit`). Paths below to those folders now refer to that repository.
+
 Every screen and flow across the imported apps, grouped by what the user is trying to do. This is the starting map for the unified i-o product and for the Figma file. The visual language (colour, type, spacing, components) is defined once in [`packages/design-system/design/design.md`](../packages/design-system/design/design.md).
 
 ## Journeys and screens
