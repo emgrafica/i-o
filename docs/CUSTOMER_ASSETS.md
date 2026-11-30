@@ -30,9 +30,9 @@ The former client's name was removed from all code, labels and UI on 2026-11-30 
 - `packages/design-system/src/assets/images/logo_horizontal.png`
 - `packages/design-system/src/assets/images/brand.png`
 - `packages/design-system/src/assets/icons/brand-logo-black.svg`
-- `packages/design-system/src/component/gearStore/gearStore.scss`
-- `packages/design-system/src/component/gearStore/gearStore.stories.js`
-- `packages/design-system/src/component/gearStore/gearStore.js`
+- `packages/design-system/src/component/unitStore/unitStore.scss`
+- `packages/design-system/src/component/unitStore/unitStore.stories.js`
+- `packages/design-system/src/component/unitStore/unitStore.js`
 - `packages/design-system-classic/src/assets/images/logo_horizontal.png`
 - `packages/design-system-classic/src/assets/icons/brand-icon.gif`
 - `packages/design-system-classic/src/assets/icons/brand-logo-black.svg`
@@ -66,7 +66,7 @@ The former client's name was removed from all code, labels and UI on 2026-11-30 
 
 ## Components
 
-- `packages/design-system/src/component/gearStore/`: customer product promotion card. Remove it, or turn it into a generic "Featured service" card.
+- `packages/design-system/src/component/unitStore/`: customer product promotion card. Remove it, or turn it into a generic "Featured service" card.
 
 ## Endpoints and content to replace in phase 2
 
