@@ -6,7 +6,7 @@ These came from customer projects. Working-title names are already gone (see `NA
 
 ## Mentions by part
 
-| Part | "DXC" | GE / GE Capital | ServiceNow tenant URLs |
+| Part | Former client name (now removed) | GE / GE Capital | ServiceNow tenant URLs |
 |---|---|---|---|
 | `apps/portal` | 284 | 15 | 1 |
 | `apps/catalog` | 0 | 238 | 0 |
@@ -14,40 +14,39 @@ These came from customer projects. Working-title names are already gone (see `NA
 | `packages/design-system-classic` | 27 | 2 | 0 |
 | `packages/design-system` | 129 | 0 | 1 |
 
-Find them with `grep -rniE 'dxc|gecapital|\bGE\b|service-now.com' apps packages`.
+The former client's name was removed from all code, labels and UI on 2026-11-30 (replaced with the fictional *Oakline* or with Unit); logo images were replaced with neutral placeholders. Find the remaining items with `grep -rniE 'gecapital|\bGE\b|service-now.com' apps packages`.
 
 ## Logo files
 
-- `apps/hub/src/assets/icons/dxc-icon.gif`
-- `apps/hub/public/logo_dxc_logo.png`
-- `apps/portal/src/assets/images/homePage/HomeDxcBlur.jpg`
-- `apps/portal/src/assets/images/homePage/HomeDxc.jpg`
-- `apps/portal/src/assets/images/branding/logo_dxc_logo_horizontal.png`
-- `apps/portal/src/assets/images/branding/DXC Logo_White RGB.png`
-- `apps/portal/src/assets/images/branding/DXC Logo_Purple+Black RGB.png`
-- `apps/portal/src/assets/images/getSupport/dxcImage-white.png`
-- `apps/portal/src/assets/images/getSupport/dxcImage.png`
-- `packages/design-system/src/assets/images/logo_dxc_logo_horizontal.png`
-- `packages/design-system/src/assets/images/dxcbrand.png`
-- `packages/design-system/src/assets/icons/dxc-blacklogo.svg`
-- `packages/design-system/src/component/dxcGear/dxcGear.scss`
-- `packages/design-system/src/component/dxcGear/dxcGear.stories.js`
-- `packages/design-system/src/component/dxcGear/dxcGear.js`
-- `packages/design-system-classic/src/assets/images/logo_dxc_logo_horizontal.png`
-- `packages/design-system-classic/src/assets/icons/dxc-icon.gif`
-- `packages/design-system-classic/src/assets/icons/dxc-blacklogo.svg`
-- `packages/design-system-classic/src/assets/icons/dxc-logo.svg`
+- `apps/hub/src/assets/icons/brand-icon.gif`
+- `apps/hub/public/logo.png`
+- `apps/portal/src/assets/images/homePage/HomeBannerBlur.jpg`
+- `apps/portal/src/assets/images/homePage/HomeBanner.jpg`
+- `apps/portal/src/assets/images/branding/logo_horizontal.png`
+- `apps/portal/src/assets/images/branding/logo-white.png`
+- `apps/portal/src/assets/images/branding/logo-black.png`
+- `apps/portal/src/assets/images/getSupport/supportImage-white.png`
+- `apps/portal/src/assets/images/getSupport/supportImage.png`
+- `packages/design-system/src/assets/images/logo_horizontal.png`
+- `packages/design-system/src/assets/images/brand.png`
+- `packages/design-system/src/assets/icons/brand-logo-black.svg`
+- `packages/design-system/src/component/gearStore/gearStore.scss`
+- `packages/design-system/src/component/gearStore/gearStore.stories.js`
+- `packages/design-system/src/component/gearStore/gearStore.js`
+- `packages/design-system-classic/src/assets/images/logo_horizontal.png`
+- `packages/design-system-classic/src/assets/icons/brand-icon.gif`
+- `packages/design-system-classic/src/assets/icons/brand-logo-black.svg`
 
 ## Customer photography (large files)
 
 - `apps/portal/src/assets/images/homePage/BottomBackgroundXS.png`
-- `apps/portal/src/assets/images/homePage/HomeDxcBlur.jpg`
+- `apps/portal/src/assets/images/homePage/HomeBannerBlur.jpg`
 - `apps/portal/src/assets/images/homePage/BottomBackgroundM.png`
 - `apps/portal/src/assets/images/homePage/HomeHero.jpg`
 - `apps/portal/src/assets/images/homePage/TechnologyBackgorundLG.png`
 - `apps/portal/src/assets/images/homePage/TechnologyBackgorundM.png`
 - `apps/portal/src/assets/images/homePage/blueM.png`
-- `apps/portal/src/assets/images/homePage/HomeDxc.jpg`
+- `apps/portal/src/assets/images/homePage/HomeBanner.jpg`
 - `apps/portal/src/assets/images/homePage/TechnologyBackgorundXL.png`
 - `apps/portal/src/assets/images/homePage/TechnologyBackgorundXS.png`
 - `apps/portal/src/assets/images/homePage/BottomBackgroundXL.png`
@@ -67,7 +66,7 @@ Find them with `grep -rniE 'dxc|gecapital|\bGE\b|service-now.com' apps packages`
 
 ## Components
 
-- `packages/design-system/src/component/dxcGear/`: customer product promotion card. Remove it, or turn it into a generic "Featured service" card.
+- `packages/design-system/src/component/gearStore/`: customer product promotion card. Remove it, or turn it into a generic "Featured service" card.
 
 ## Endpoints and content to replace in phase 2
 
