@@ -1,39 +1,11 @@
-# Getting Started with i-o StoryBook
+# @i-o/design-system-classic
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+The earlier i-o component library: 18 components (cards, top navigation, footer, dialogs, comments, upload) built on **Ant Design 4**. It's kept runnable in Storybook as the reference for the portal it came from, until its components are folded into `@i-o/design-system`.
 
-## Install 
+```bash
+# from the repo root
+npm install
+npm run storybook:classic      # http://localhost:6008
+```
 
-### `npm i git+https://github.dxc.com/MWA/io-storybook.git`
-
-## For development at local environment
-Clone this repo to your local.
-
-**For starting storybook**
-### `npm run storybook`
-
-
-
-**For build component**
-### `npm run build`
-It will bundle all components at export at ./build
-
-
-
-
-**Link your project to Storybook components**
-### `npm link {your local directory}`
-
-It will be link ./build folder to your package.
-
-
-
-
-**Useage:**
-### `import { IoCard} from '@i-o/design-system-classic'`
-
-## Public storybook:
-### `npm run build-storybook`
-
-The bundle files will contain at ./storybook-static
-
+**2026 changes:** Create React App and Storybook 6 were replaced with Vite 6 and Storybook 8, and node-sass with Dart Sass. The purple brand colours are now black and greys, as in `@i-o/design-system` (55 replacements, listed in `.recolor-log.json`). Customer text in sample props (copyright line, links) is listed in `docs/CUSTOMER_ASSETS.md` at the repo root.

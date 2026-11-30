@@ -1,0 +1,21 @@
+{
+ "src/assets/icons/open-link-icon.svg": 1,
+ "src/assets/icons/chat-large-icon.svg": 1,
+ "src/assets/icons/laptop-icon.svg": 1,
+ "src/assets/icons/article.svg": 1,
+ "src/assets/icons/phone-icon.svg": 1,
+ "src/assets/icons/arrow-right-purple.svg": 1,
+ "src/assets/icons/support-generic.svg": 1,
+ "src/assets/icons/empty-icon.svg": 3,
+ "src/assets/icons/tool-icon.svg": 1,
+ "src/assets/icons/arrow-back.svg": 1,
+ "src/assets/icons/icon-sent-purple.svg": 1,
+ "src/assets/icons/dxc-logo.svg": 5,
+ "src/assets/icons/right-outline-purple.svg": 1,
+ "src/assets/icons/pc-refresh.svg": 1,
+ "src/component/footerComponent/footer.scss": 2,
+ "src/component/dialogComponent/popupDialog/popupDialog.scss": 2,
+ "src/component/cardComponent/deviceInfoCard/deviceInfoCard.scss": 1,
+ "src/styles/variable.scss": 27,
+ "src/styles/common.scss": 3
+}

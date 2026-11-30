@@ -1,6 +1,4 @@
-import { addons } from '@storybook/addons';
-import dxcTheme from './theming';
+import { addons } from '@storybook/manager-api';
+import theme from './theming';
 
-addons.setConfig({
-  theme: dxcTheme,
-});
+addons.setConfig({ theme });

@@ -15,7 +15,7 @@ This monorepo holds the i-o design system and the first **surfaces** (portal, ca
 | `packages/ui` | `@i-o/ui` | React 18 building blocks on the `--io-*` tokens | v0.1 |
 | `packages/design-system` | `@i-o/design-system` | Design tokens (DTCG, Figma export) and the 63-component React 17 library with Storybook 8 | Rebuilt |
 | `apps/portal` | `@i-o/portal` | **The first surface**: home, get help, requests and approvals, my technology, catalog, knowledge, search. English and German | v0.1 |
-| `packages/design-system-classic` | n/a | Earlier component library; folded into the design system in phase 3 | Not built |
+| `packages/design-system-classic` | `@i-o/design-system-classic` | Earlier component library (18 components, Ant Design 4) in Storybook 8: `npm run storybook:classic` | Rebuilt |
 | `reference/` | n/a | The 2021 portal, catalog and hub, kept as design reference only | Not built |
 
 ## Run it
