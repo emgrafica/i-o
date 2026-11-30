@@ -4,7 +4,9 @@
 
 i-o unifies technical systems and human systems (software, hardware, people and organisations) into one hybrid, evolving, intelligent system: a **cybernetic organism**. Generative AI now handles both the technical complexity and the natural language people use, so i-o can connect worlds that were never integrated before, in the workplace and beyond. Read the full [vision](docs/VISION.md).
 
-This monorepo holds the i-o API, its connectors and the first **surfaces**, rebuilt as clients of one i-o API over connected systems. The design system is **[Unit](https://github.com/emgrafica/unit)** (`emgrafica/unit`): tokens, components, Storybook and the 2021 portal demos all live there. See the [roadmap](docs/ROADMAP.md).
+i-o systems is a **system integrator and data/API platform**: it unifies the data of distributed systems and exposes insights and events to automated and AI orchestration. It is front-end agnostic. Its preferred experience layer is **[Unit](https://github.com/emgrafica/unit)**, emgrafica's headless, data-driven workplace experience product (design system, components and the 2021 portal demos live there).
+
+This monorepo holds the i-o API contract, its connectors and a reference client (`apps/portal`). See the [roadmap](docs/ROADMAP.md).
 
 ## Layout
 
