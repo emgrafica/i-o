@@ -1,0 +1,25 @@
+{
+  "name": "i-o",
+  "private": true,
+  "description": "i-o systems: an integrated workplace product over systems of record. Monorepo for the i-o API, connectors and apps. The design system is Unit (emgrafica/unit).",
+  "author": "emgrafica (Michael Dempsey)",
+  "license": "UNLICENSED",
+  "homepage": "https://i-o.systems",
+  "workspaces": [
+    "packages/api",
+    "packages/connector-mock",
+    "packages/ui",
+    "apps/portal"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @i-o/portal",
+    "build": "npm run build -w @i-o/portal",
+    "typecheck": "npm run typecheck -w @i-o/api -w @i-o/connector-mock -w @i-o/portal",
+    "test": "npm test -w @i-o/connector-mock",
+    "check:names": "bash scripts/check-names.sh",
+    "sync:unit-tokens": "bash scripts/sync-unit-tokens.sh"
+  },
+  "engines": {
+    "node": ">=20.11"
+  }
+}

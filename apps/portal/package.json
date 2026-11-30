@@ -1,0 +1,31 @@
+{
+  "name": "@i-o/portal",
+  "version": "0.1.0",
+  "description": "i-o portal: the first surface of i-o systems. Home, get help, requests and approvals, my technology, catalog and knowledge, over the i-o API.",
+  "private": true,
+  "type": "module",
+  "license": "UNLICENSED",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -p . && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc -p ."
+  },
+  "dependencies": {
+    "@i-o/api": "*",
+    "@i-o/connector-mock": "*",
+    "@i-o/ui": "*",
+    "i18next": "^23.16.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-i18next": "^15.1.0",
+    "react-router-dom": "^6.28.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "~5.7.0",
+    "vite": "^6.0.0"
+  }
+}

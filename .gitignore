@@ -1,0 +1,14 @@
+node_modules/
+dist/
+build/
+storybook-static/
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
+.eslintcache
+
+# Local-only copies of third-party libraries (never commit)
+.local/
+**/node_modules/@lumos/
